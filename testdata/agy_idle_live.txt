@@ -1,0 +1,8 @@
+─────────\
+─────────
+>
+─────────\
+─────────
+One background task
+Status ready
+? for shortcuts

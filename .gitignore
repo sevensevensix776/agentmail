@@ -1,0 +1,6 @@
+/agentmail
+*.db
+*.db-*
+.crush/
+.env
+.env.*
